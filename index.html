@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Profile</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<!-- Top Header -->
+<header class="header">
+    <div class="logo-title">
+        <img src="images/logo.png" alt="Logo" class="logo">
+        <div class="title">
+            <p>THE</p>
+            <p>LEADERSHIP</p>
+            <p>THREAD</p>
+        </div>
+    </div>
+    <div class="user-info">
+        <div class="user-details">
+            <img src="images/user.png" alt="User" class="user-avatar">
+            <span class="user-name">Dr. John Doe</span>
+            <img src="images/chevron-down-solid-full.svg" alt="" class="icon">
+        </div>
+        <img src="images/brand.png" alt="" class="brand-logo">
+    </div>
+    <div class="user-details-sm">
+        <img src="images/user.png" alt="User" class="user-avatar">
+        <div class="hamburger">☰</div>
+    </div>
+</header>
+
+<!-- Form Section -->
+<main class="form-container">
+    <h1>Create Your Profile</h1>
+    <form>
+        <!-- Name -->
+        <div class="form-row">
+            <div class="form-group">
+                <label for="first-name">Your Name</label>
+                <input type="text" id="first-name" placeholder="First Name">
+            </div>
+            <div class="form-group">
+                <label>&nbsp;</label>
+                <input type="text" placeholder="Last Name">
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="form-row">
+            <div class="form-group">
+                <label for="email">Contact Details</label>
+                <input type="email" id="email" placeholder="Email">
+            </div>
+            <div class="form-group">
+                <label>&nbsp;</label>
+                <input type="text" placeholder="Mobile No">
+            </div>
+        </div>
+
+        <!-- Role -->
+        <div class="form-row">
+            <div class="form-group">
+                <label for="role">Select Primary Role:</label>
+
+                <!-- Custom Dropdown -->
+                <div class="dropdown" id="role-dropdown">
+                    <button type="button" class="dropdown-toggle">Select Role</button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-group">
+                            <div class="dropdown-label">Specialist</div>
+                            <div class="dropdown-item">Owner</div>
+                            <div class="dropdown-item">Partner</div>
+                            <div class="dropdown-item">Associate</div>
+                        </div>
+                        <hr />
+                        <div class="dropdown-group">
+                            <div class="dropdown-label">Others</div>
+                            <div class="dropdown-item">Hygienist</div>
+                            <div class="dropdown-item">Practice Success Director</div>
+                            <div class="dropdown-item">Strategic Growth Partner</div>
+                            <div class="dropdown-item">Treatment Consultant</div>
+                            <div class="dropdown-item">Custom Role</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Custom Dropdown -->
+
+            </div>
+            <div class="form-group">
+                <label>Specialty Type</label>
+
+                <!-- Custom Dropdown for Specialty -->
+                <div class="dropdown" id="specialty-dropdown">
+                    <button type="button" class="dropdown-toggle">Select Specialty</button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-group">
+                            <div class="dropdown-item">Periodontist</div>
+                            <div class="dropdown-item">Endodontist</div>
+                            <div class="dropdown-item">Oral Surgeon</div>
+                            <div class="dropdown-item">Prosthodontist</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Custom Dropdown -->
+
+            </div>
+
+        </div>
+
+        <!-- Checkbox -->
+        <div class="checkbox">
+            <input type="checkbox">
+            <label>Is this user a producer?</label>
+        </div>
+
+        <!-- Location -->
+        <div class="form-row">
+            <div class="form-group">
+                <label for="location1">Select Location</label>
+                <select id="location1">
+                    <option>Select</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>&nbsp;</label>
+                <select>
+                    <option>Select</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-row">
+            <button type="button" class="cancel-btn">Cancel</button>
+            <button type="submit" class="submit-btn">Submit</button>
+        </div>
+    </form>
+</main>
+
+<script>
+    // Dropdown toggle functionality
+    document.querySelectorAll('.dropdown-toggle').forEach(button => {
+        button.addEventListener('click', () => {
+            button.parentElement.classList.toggle('open');
+        });
+    });
+
+    // Set selected item text into button
+    document.querySelectorAll('.dropdown-item').forEach(item => {
+        item.addEventListener('click', (e) => {
+            let dropdown = e.target.closest('.dropdown');
+            dropdown.querySelector('.dropdown-toggle').textContent = e.target.textContent;
+            dropdown.classList.remove('open');
+        });
+    });
+</script>
+</body>
+</html>

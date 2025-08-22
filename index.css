@@ -1,0 +1,258 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background: #fff;
+    color: #000;
+}
+
+.logo {
+    height: 60px;
+}
+
+.title p {
+    margin: 0;
+}
+
+.brand-logo {
+    height: 60px;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    justify-content: center;
+    gap: 8px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    justify-content: center;
+}
+
+.user-details {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+}
+
+.user-avatar {
+    height: 40px;
+    border-radius: 50%;
+}
+
+.icon {
+    height: 20px;
+}
+
+.user-name {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Form Container */
+.form-container {
+    background: #2B414F;
+    padding: 32px 40px;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+.form-container h1 {
+    font-size: 24px;
+    font-weight: 600; /* Bold as per guideline */
+    margin-bottom: 24px;
+    color: #fff;
+}
+
+/* Labels for form fields */
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500; /* Medium */
+    color: #C6B98B;
+    margin-bottom: 8px;
+}
+
+/* Inputs & Selects */
+input, select {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 8px;
+    border: 1px solid #999; /* Ghost border */
+    background: #1c2a34;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+/* Form Layout */
+.form-row {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    flex: 1;
+}
+
+/* Checkbox styling */
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.checkbox input {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+}
+
+.checkbox label {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #C6B98B;
+}
+
+/* Buttons */
+.button-row {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.cancel-btn,
+.submit-btn {
+    height: 40px; /* consistent button height */
+    padding: 0 20px;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.cancel-btn {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.submit-btn {
+    background: #295BFF;
+    border: none;
+    color: #fff;
+}
+
+/* Custom Dropdown */
+.dropdown {
+    position: relative;
+    width: 100%;
+}
+
+.dropdown-toggle {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 8px;
+    border: 1px solid #999;
+    background: #1c2a34;
+    color: #999;
+    cursor: pointer;
+    text-align: left;
+}
+
+.dropdown.open .dropdown-menu {
+    display: block;
+}
+
+.dropdown-label{
+    color : #999999;
+    padding: 10px;
+    font-size: 14px;
+}
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 110%;
+    left: 0;
+    width: 100%;
+    background: #2B414F;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 1000;
+    padding: 4px 0;
+}
+
+.dropdown-item {
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.dropdown-item:hover {
+    background: #1c2a34;
+}
+
+.dropdown hr {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin: 6px 0;
+}
+
+/* Mobile Responsiveness */
+.user-details-sm { display: none; }
+
+@media (max-width: 500px) {
+    .user-details-sm {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        justify-content: center;
+    }
+    .user-info { display: none; }
+
+    .form-container {
+        padding: 24px 16px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .button-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .button-row button {
+        width: 100%;
+    }
+}
